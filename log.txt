@@ -1,0 +1,276 @@
+[2025-09-14 19:42:35] Amr detected
+[2025-09-14 19:42:35] Amr detected
+[2025-09-14 19:42:36] Amr detected
+[2025-09-14 19:42:36] Amr detected
+[2025-09-14 19:42:36] Amr detected
+[2025-09-14 19:42:37] Amr detected
+[2025-09-14 19:42:37] Amr detected
+[2025-09-14 19:42:38] Amr detected
+[2025-09-14 19:42:38] Amr detected
+[2025-09-14 19:42:38] Amr detected
+[2025-09-14 19:42:39] Amr detected
+[2025-09-14 19:42:39] Amr detected
+[2025-09-14 19:42:40] Amr detected
+[2025-09-14 23:13:32] Maybe Amr detected
+[2025-09-14 23:13:33] Amr detected
+[2025-09-14 23:13:35] Maybe Amr detected
+[2025-09-14 23:13:35] Maybe Amr detected
+[2025-09-14 23:13:36] Maybe Amr detected
+[2025-09-14 23:13:36] Maybe Amr detected
+[2025-09-14 23:13:37] Maybe Amr detected
+[2025-09-14 23:13:37] Maybe Amr detected
+[2025-09-14 23:13:38] Amr detected
+[2025-09-14 23:13:40] Maybe Amr detected
+[2025-09-14 23:13:41] Maybe Amr detected
+[2025-09-14 23:13:43] Maybe Amr detected
+[2025-09-14 23:13:45] Amr detected
+[2025-09-14 23:13:45] Maybe Amr detected
+[2025-09-14 23:13:46] Unknown detected
+[2025-09-14 23:13:47] Amr detected
+[2025-09-14 23:13:47] Maybe Amr detected
+[2025-09-14 23:13:48] Amr detected
+[2025-09-14 23:13:48] Amr detected
+[2025-09-14 23:13:48] Amr detected
+[2025-09-14 23:13:49] Amr detected
+[2025-09-14 23:13:49] Amr detected
+[2025-09-14 23:13:50] Amr detected
+[2025-09-14 23:13:50] Amr detected
+[2025-09-14 23:13:50] Maybe Amr detected
+[2025-09-14 23:13:51] Maybe Amr detected
+[2025-09-14 23:13:51] Maybe Amr detected
+[2025-09-14 23:13:52] Amr detected
+[2025-09-14 23:13:52] Amr detected
+[2025-09-14 23:13:52] Amr detected
+[2025-09-14 23:13:53] Maybe Amr detected
+[2025-09-14 23:13:54] Maybe Amr detected
+[2025-09-14 23:14:00] Amr detected
+[2025-09-14 23:14:04] Maybe Amr detected
+[2025-09-14 23:14:04] Maybe Amr detected
+[2025-09-14 23:14:05] Maybe Amr detected
+[2025-09-14 23:14:09] Amr detected
+[2025-09-14 23:14:10] Maybe Amr detected
+[2025-09-14 23:14:10] Maybe Amr detected
+[2025-09-14 23:14:10] Maybe Amr detected
+[2025-09-14 23:14:11] Maybe Amr detected
+[2025-09-14 23:14:11] Maybe Amr detected
+[2025-09-14 23:14:12] Amr detected
+[2025-09-14 23:14:12] Maybe Amr detected
+[2025-09-14 23:14:12] Amr detected
+[2025-09-14 23:14:13] Maybe Amr detected
+[2025-09-14 23:14:13] Maybe Amr detected
+[2025-09-14 23:14:14] Maybe Amr detected
+[2025-09-14 23:14:14] Maybe Amr detected
+[2025-09-14 23:14:15] Maybe Amr detected
+[2025-09-14 23:14:15] Amr detected
+[2025-09-14 23:14:15] Amr detected
+[2025-09-14 23:14:16] Maybe Amr detected
+[2025-09-14 23:14:16] Maybe Amr detected
+[2025-09-14 23:14:17] Maybe Amr detected
+[2025-09-14 23:14:17] Amr detected
+[2025-09-14 23:14:17] Maybe Amr detected
+[2025-09-14 23:14:18] Maybe Amr detected
+[2025-09-14 23:14:19] Maybe Amr detected
+[2025-09-14 23:14:19] Amr detected
+[2025-09-14 23:14:20] Maybe Amr detected
+[2025-09-14 23:14:41] Maybe Amr detected
+[2025-09-14 23:14:41] Amr detected
+[2025-09-14 23:14:48] Amr detected
+[2025-09-14 23:15:22] Amr detected
+[2025-09-14 23:15:23] Maybe Amr detected
+[2025-09-14 23:15:24] Maybe Amr detected
+[2025-09-14 23:15:25] Maybe Amr detected
+[2025-09-14 23:15:25] Maybe Amr detected
+[2025-09-14 23:15:26] Maybe Amr detected
+[2025-09-14 23:15:27] Amr detected
+[2025-09-14 23:15:27] Maybe Amr detected
+[2025-09-14 23:15:28] Maybe Amr detected
+[2025-09-14 23:15:28] Maybe Amr detected
+[2025-09-14 23:15:28] Maybe Amr detected
+[2025-09-14 23:15:29] Amr detected
+[2025-09-14 23:15:29] Amr detected
+[2025-09-14 23:15:30] Maybe Amr detected
+[2025-09-14 23:15:30] Maybe Amr detected
+[2025-09-14 23:15:31] Amr detected
+[2025-09-14 23:15:31] Maybe Amr detected
+[2025-09-14 23:15:32] Maybe Amr detected
+[2025-09-14 23:15:32] Maybe Amr detected
+[2025-09-14 23:15:33] Amr detected
+[2025-09-14 23:15:33] Amr detected
+[2025-09-14 23:15:33] Maybe Amr detected
+[2025-09-14 23:15:35] Amr detected
+[2025-09-14 23:15:35] Maybe Amr detected
+[2025-09-14 23:15:36] Maybe Amr detected
+[2025-09-14 23:15:36] Maybe Amr detected
+[2025-09-14 23:15:36] Maybe Amr detected
+[2025-09-14 23:15:37] Maybe Amr detected
+[2025-09-14 23:15:37] Maybe Amr detected
+[2025-09-14 23:15:38] Maybe Amr detected
+[2025-09-14 23:15:38] Maybe Amr detected
+[2025-09-14 23:15:39] Maybe Amr detected
+[2025-09-14 23:15:39] Maybe Amr detected
+[2025-09-14 23:15:39] Maybe Amr detected
+[2025-09-14 23:15:40] Maybe Amr detected
+[2025-09-14 23:15:40] Maybe Amr detected
+[2025-09-14 23:15:41] Maybe Amr detected
+[2025-09-14 23:15:41] Amr detected
+[2025-09-14 23:15:42] Maybe Amr detected
+[2025-09-14 23:15:42] Maybe Amr detected
+[2025-09-14 23:15:42] Maybe Amr detected
+[2025-09-14 23:15:43] Maybe Amr detected
+[2025-09-14 23:15:43] Maybe Amr detected
+[2025-09-14 23:15:43] Maybe Amr detected
+[2025-09-14 23:15:44] Maybe Amr detected
+[2025-09-14 23:15:44] Maybe Amr detected
+[2025-09-14 23:15:45] Maybe Amr detected
+[2025-09-14 23:15:45] Maybe Amr detected
+[2025-09-14 23:15:45] Maybe Amr detected
+[2025-09-14 23:15:46] Maybe Amr detected
+[2025-09-14 23:15:46] Maybe Amr detected
+[2025-09-14 23:15:47] Maybe Amr detected
+[2025-09-14 23:15:47] Maybe Amr detected
+[2025-09-14 23:15:48] Maybe Amr detected
+[2025-09-14 23:15:48] Maybe Amr detected
+[2025-09-14 23:15:49] Maybe Amr detected
+[2025-09-14 23:15:49] Unknown detected
+[2025-09-14 23:15:50] Maybe Amr detected
+[2025-09-14 23:15:50] Maybe Amr detected
+[2025-09-14 23:15:50] Maybe Amr detected
+[2025-09-14 23:15:51] Maybe Amr detected
+[2025-09-14 23:15:51] Maybe Amr detected
+[2025-09-14 23:15:53] Maybe Amr detected
+[2025-09-14 23:15:54] Maybe Amr detected
+[2025-09-14 23:15:58] Maybe Amr detected
+[2025-09-14 23:15:59] Maybe Amr detected
+[2025-09-14 23:15:59] Unknown detected
+[2025-09-14 23:16:00] Maybe Amr detected
+[2025-09-14 23:16:00] Maybe Amr detected
+[2025-09-14 23:16:00] Maybe Amr detected
+[2025-09-14 23:16:01] Maybe Amr detected
+[2025-09-14 23:16:02] Maybe Amr detected
+[2025-09-14 23:16:03] Amr detected
+[2025-09-14 23:16:04] Amr detected
+[2025-09-14 23:16:04] Maybe Amr detected
+[2025-09-14 23:16:04] Maybe Amr detected
+[2025-09-14 23:16:05] Maybe Amr detected
+[2025-09-14 23:16:05] Maybe Amr detected
+[2025-09-14 23:16:06] Amr detected
+[2025-09-14 23:16:06] Maybe Amr detected
+[2025-09-14 23:16:06] Amr detected
+[2025-09-14 23:16:07] Maybe Amr detected
+[2025-09-14 23:16:07] Amr detected
+[2025-09-14 23:16:08] Amr detected
+[2025-09-14 23:16:08] Amr detected
+[2025-09-14 23:16:09] Maybe Amr detected
+[2025-09-14 23:16:09] Amr detected
+[2025-09-14 23:16:09] Amr detected
+[2025-09-14 23:16:10] Amr detected
+[2025-09-14 23:16:10] Amr detected
+[2025-09-14 23:16:11] Amr detected
+[2025-09-14 23:16:11] Amr detected
+[2025-09-14 23:16:11] Amr detected
+[2025-09-14 23:16:12] Maybe Amr detected
+[2025-09-14 23:16:13] Amr detected
+[2025-09-14 23:16:13] Maybe Amr detected
+[2025-09-14 23:16:14] Amr detected
+[2025-09-14 23:16:15] Maybe Amr detected
+[2025-09-14 23:16:16] Maybe Amr detected
+[2025-09-14 23:16:16] Maybe Amr detected
+[2025-09-14 23:16:16] Amr detected
+[2025-09-14 23:16:17] Maybe Amr detected
+[2025-09-14 23:16:18] Amr detected
+[2025-09-14 23:16:18] Maybe Amr detected
+[2025-09-14 23:16:19] Amr detected
+[2025-09-14 23:16:19] Maybe Amr detected
+[2025-09-14 23:16:20] Maybe Amr detected
+[2025-09-14 23:16:20] Maybe Amr detected
+[2025-09-14 23:16:20] Maybe Amr detected
+[2025-09-14 23:16:21] Maybe Amr detected
+[2025-09-14 23:16:21] Maybe Amr detected
+[2025-09-14 23:16:22] Maybe Amr detected
+[2025-09-14 23:16:22] Maybe Amr detected
+[2025-09-14 23:16:23] Maybe Amr detected
+[2025-09-14 23:16:23] Maybe Amr detected
+[2025-09-14 23:16:23] Amr detected
+[2025-09-14 23:16:24] Maybe Amr detected
+[2025-09-14 23:16:24] Amr detected
+[2025-09-14 23:16:25] Maybe Amr detected
+[2025-09-14 23:16:25] Maybe Amr detected
+[2025-09-14 23:16:25] Maybe Amr detected
+[2025-09-14 23:16:26] Maybe Amr detected
+[2025-09-14 23:16:26] Maybe Amr detected
+[2025-09-14 23:16:27] Amr detected
+[2025-09-14 23:16:27] Maybe Amr detected
+[2025-09-14 23:16:27] Amr detected
+[2025-09-14 23:16:28] Maybe Amr detected
+[2025-09-14 23:16:28] Maybe Amr detected
+[2025-09-14 23:16:29] Maybe Amr detected
+[2025-09-14 23:16:29] Maybe Amr detected
+[2025-09-14 23:16:29] Maybe Amr detected
+[2025-09-14 23:16:30] Maybe Amr detected
+[2025-09-14 23:16:30] Maybe Amr detected
+[2025-09-14 23:16:31] Maybe Amr detected
+[2025-09-14 23:16:31] Maybe Amr detected
+[2025-09-14 23:16:31] Maybe Amr detected
+[2025-09-14 23:16:32] Maybe Amr detected
+[2025-09-14 23:16:32] Amr detected
+[2025-09-14 23:16:33] Amr detected
+[2025-09-14 23:16:33] Amr detected
+[2025-09-14 23:16:34] Amr detected
+[2025-09-14 23:16:34] Maybe Amr detected
+[2025-09-14 23:16:35] Maybe Amr detected
+[2025-09-14 23:16:35] Amr detected
+[2025-09-14 23:16:35] Amr detected
+[2025-09-14 23:16:36] Amr detected
+[2025-09-14 23:16:36] Amr detected
+[2025-09-14 23:16:37] Maybe Amr detected
+[2025-09-14 23:16:37] Maybe Amr detected
+[2025-09-14 23:16:37] Maybe Amr detected
+[2025-09-14 23:16:38] Maybe Amr detected
+[2025-09-14 23:16:38] Amr detected
+[2025-09-14 23:16:39] Maybe Amr detected
+[2025-09-14 23:16:39] Maybe Amr detected
+[2025-09-14 23:16:40] Maybe Amr detected
+[2025-09-14 23:16:40] Amr detected
+[2025-09-14 23:16:40] Maybe Amr detected
+[2025-09-14 23:16:41] Maybe Amr detected
+[2025-09-14 23:16:41] Amr detected
+[2025-09-14 23:16:42] Maybe Amr detected
+[2025-09-14 23:16:42] Maybe Amr detected
+[2025-09-14 23:16:42] Maybe Amr detected
+[2025-09-14 23:16:43] Amr detected
+[2025-09-14 23:16:43] Maybe Amr detected
+[2025-09-14 23:16:44] Maybe Amr detected
+[2025-09-14 23:16:44] Maybe Amr detected
+[2025-09-14 23:16:44] Amr detected
+[2025-09-14 23:16:46] Maybe Amr detected
+[2025-09-14 23:16:47] Unknown detected
+[2025-09-14 23:16:47] Unknown detected
+[2025-09-14 23:16:47] Unknown detected
+[2025-09-14 23:16:48] Maybe Amr detected
+[2025-09-14 23:16:48] Unknown detected
+[2025-09-14 23:16:48] Unknown detected
+[2025-09-14 23:16:49] Unknown detected
+[2025-09-14 23:16:49] Unknown detected
+[2025-09-14 23:16:58] Maybe Amr detected
+[2025-09-14 23:16:59] Maybe Amr detected
+[2025-09-14 23:17:00] Amr detected
+[2025-09-14 23:17:00] Amr detected
+[2025-09-14 23:17:01] Maybe Amr detected
+[2025-09-14 23:17:01] Amr detected
+[2025-09-14 23:17:02] Amr detected
+[2025-09-14 23:17:02] Amr detected
+[2025-09-14 23:17:05] Amr detected
+[2025-09-14 23:17:05] Amr detected
+[2025-09-14 23:17:08] Maybe Amr detected
+[2025-09-14 23:17:15] Maybe Amr detected
+[2025-09-14 23:17:16] Amr detected
+[2025-09-14 23:17:50] Maybe Amr detected
+[2025-09-14 23:17:51] Maybe Amr detected
+[2025-09-14 23:17:59] Maybe Amr detected
+[2025-09-14 23:18:00] Maybe Amr detected
+[2025-09-14 23:18:13] Amr detected
+[2025-09-14 23:18:14] Maybe Amr detected
+[2025-09-14 23:18:30] Maybe Amr detected
+[2025-09-14 23:18:31] Maybe Amr detected
+[2025-09-14 23:18:33] Amr detected
+[2025-09-14 23:18:34] Maybe Amr detected
